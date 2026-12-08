@@ -1,0 +1,534 @@
+{
+  "sample": "0000",
+  "alignment": {
+    "method": "identity",
+    "reason": "Identity retained: already aligned (highest Edge-IoU & Mask-IoU)",
+    "before_edge_iou": 0.5479,
+    "after_edge_iou": 0.5479,
+    "before_mask_iou": 0.9776,
+    "after_mask_iou": 0.9776,
+    "table": {
+      "identity": {
+        "edge_iou": 0.5479,
+        "mask_iou": 0.9776
+      },
+      "homography": {
+        "edge_iou": 0.4188,
+        "mask_iou": 0.9697
+      },
+      "ecc_homography": {
+        "edge_iou": 0.5244,
+        "mask_iou": 0.9653
+      }
+    }
+  },
+  "thresholds": {
+    "absent_max": 0.2644,
+    "present_min": 0.3244
+  },
+  "summary": {
+    "total_parts": 32,
+    "present": 6,
+    "absent": 2,
+    "uncertain": 14,
+    "not_visible": 10
+  },
+  "deep_feature_status": "skipped (torch not installed)",
+  "parts": [
+    {
+      "name": "Side cover 2",
+      "pixel_value": 1,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Side cover-1",
+      "pixel_value": 2,
+      "area_px": 543870,
+      "status": "PRESENT",
+      "confidence": 0.5584,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "ssim": 0.7263,
+        "boundary_rec": 0.2464,
+        "edge_sim": 0.2207
+      }
+    },
+    {
+      "name": "Large_washer-2",
+      "pixel_value": 3,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Large_washer-3",
+      "pixel_value": 4,
+      "area_px": 40,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour bolt present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Large_washer-4",
+      "pixel_value": 5,
+      "area_px": 37,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour bolt present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Large_washer-5",
+      "pixel_value": 6,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Large_washer-1",
+      "pixel_value": 7,
+      "area_px": 58,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour bolt present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Small_Washer_2",
+      "pixel_value": 8,
+      "area_px": 1513,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour bolt present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Small_Washer_1",
+      "pixel_value": 9,
+      "area_px": 1000,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour bolt present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M10_5",
+      "pixel_value": 10,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M10_4",
+      "pixel_value": 11,
+      "area_px": 24,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour M10 fastener present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M10_3",
+      "pixel_value": 12,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M10_2",
+      "pixel_value": 13,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M10_1",
+      "pixel_value": 14,
+      "area_px": 60,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour M10 fastener present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M10_5",
+      "pixel_value": 15,
+      "area_px": 4292,
+      "status": "PRESENT",
+      "confidence": 0.541,
+      "geometry_found": true,
+      "geometry_fit": 0.7973,
+      "context": null,
+      "metrics": {
+        "boundary_rec": 0.4886,
+        "interior_grad": 0.6326,
+        "ring_contrast": 0.8217,
+        "edge_sim": 0.265
+      }
+    },
+    {
+      "name": "Bolts_M10_4",
+      "pixel_value": 16,
+      "area_px": 1746,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour M10 fastener present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M10_3",
+      "pixel_value": 17,
+      "area_px": 787,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour M10 fastener present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M10_2",
+      "pixel_value": 18,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M10_1",
+      "pixel_value": 19,
+      "area_px": 4752,
+      "status": "PRESENT",
+      "confidence": 0.4097,
+      "geometry_found": true,
+      "geometry_fit": 0.6815,
+      "context": null,
+      "metrics": {
+        "boundary_rec": 0.4739,
+        "interior_grad": 0.4348,
+        "ring_contrast": 0.3763,
+        "edge_sim": 0.2091
+      }
+    },
+    {
+      "name": "Nuts_M8_6",
+      "pixel_value": 20,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M8_5",
+      "pixel_value": 21,
+      "area_px": 66,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour M8 fastener present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M8_4",
+      "pixel_value": 22,
+      "area_px": 122,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour M8 fastener present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M8_3",
+      "pixel_value": 23,
+      "area_px": 129,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour M8 fastener present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M8_2",
+      "pixel_value": 24,
+      "area_px": 2267,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour M8 fastener present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M8_1",
+      "pixel_value": 25,
+      "area_px": 30,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": "likely present (neighbour M8 fastener present)",
+      "metrics": {
+        "too_small_sliver": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M8_6",
+      "pixel_value": 26,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M8_5",
+      "pixel_value": 27,
+      "area_px": 0,
+      "status": "NOT_VISIBLE",
+      "confidence": 0.0,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "occluded": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M8_4",
+      "pixel_value": 28,
+      "area_px": 11937,
+      "status": "PRESENT",
+      "confidence": 0.4439,
+      "geometry_found": true,
+      "geometry_fit": 0.987,
+      "context": null,
+      "metrics": {
+        "boundary_rec": 0.4619,
+        "interior_grad": 0.7718,
+        "ring_contrast": 0.1446,
+        "edge_sim": 0.1424
+      }
+    },
+    {
+      "name": "Bolts_M8_3",
+      "pixel_value": 29,
+      "area_px": 11617,
+      "status": "PRESENT",
+      "confidence": 0.4706,
+      "geometry_found": true,
+      "geometry_fit": 0.9354,
+      "context": null,
+      "metrics": {
+        "boundary_rec": 0.5354,
+        "interior_grad": 0.6647,
+        "ring_contrast": 0.2191,
+        "edge_sim": 0.2038
+      }
+    },
+    {
+      "name": "Bolts_M8_2",
+      "pixel_value": 30,
+      "area_px": 12172,
+      "status": "ABSENT",
+      "confidence": 0.1791,
+      "geometry_found": true,
+      "geometry_fit": 0.712,
+      "context": null,
+      "metrics": {
+        "boundary_rec": 0.1563,
+        "interior_grad": 0.2471,
+        "ring_contrast": 0.1484,
+        "edge_sim": 0.1652
+      }
+    },
+    {
+      "name": "Bolts_M8_1",
+      "pixel_value": 31,
+      "area_px": 12333,
+      "status": "ABSENT",
+      "confidence": 0.1316,
+      "geometry_found": true,
+      "geometry_fit": 0.6767,
+      "context": null,
+      "metrics": {
+        "boundary_rec": 0.0369,
+        "interior_grad": 0.2804,
+        "ring_contrast": 0.1801,
+        "edge_sim": 0.1195
+      }
+    },
+    {
+      "name": "Box",
+      "pixel_value": 32,
+      "area_px": 1683406,
+      "status": "PRESENT",
+      "confidence": 0.6529,
+      "geometry_found": null,
+      "geometry_fit": null,
+      "context": null,
+      "metrics": {
+        "ssim": 0.8582,
+        "boundary_rec": 0.2716,
+        "edge_sim": 0.1858
+      }
+    }
+  ],
+  "location_check": {
+    "assumed_box_width_mm": 300.0,
+    "mm_per_px": 0.1634,
+    "tolerance_mm": 2.0,
+    "fasteners": [
+      {
+        "name": "Bolts_M10_5",
+        "cad_center_px": [
+          612.7,
+          1394.9
+        ],
+        "detected_center_px": null,
+        "offset_px": null,
+        "offset_mm": null,
+        "status": "NOT_MEASURED"
+      },
+      {
+        "name": "Bolts_M10_1",
+        "cad_center_px": [
+          525.7,
+          491.4
+        ],
+        "detected_center_px": null,
+        "offset_px": null,
+        "offset_mm": null,
+        "status": "NOT_MEASURED"
+      },
+      {
+        "name": "Bolts_M8_4",
+        "cad_center_px": [
+          1136.0,
+          1234.6
+        ],
+        "detected_center_px": [
+          1138.8,
+          1249.4
+        ],
+        "offset_px": 15.09,
+        "offset_mm": 2.46,
+        "status": "MISPLACED"
+      },
+      {
+        "name": "Bolts_M8_3",
+        "cad_center_px": [
+          1807.8,
+          1226.8
+        ],
+        "detected_center_px": [
+          1789.1,
+          1213.7
+        ],
+        "offset_px": 22.81,
+        "offset_mm": 3.73,
+        "status": "MISPLACED"
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "n_variants": 30,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "accuracy": 0.6667,
+  "roc_auc": 0.67,
+  "confusion_matrix": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 10,
+    "tn": 20
+  },
+  "failures": [
+    {
+      "variant_idx": 0,
+      "part": "Bolts_M8_3",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.1167
+    },
+    {
+      "variant_idx": 1,
+      "part": "Bolts_M8_3",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.1157
+    },
+    {
+      "variant_idx": 3,
+      "part": "Bolts_M8_3",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.1763
+    },
+    {
+      "variant_idx": 4,
+      "part": "Bolts_M8_3",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.1254
+    },
+    {
+      "variant_idx": 5,
+      "part": "Bolts_M8_4",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.0999
+    },
+    {
+      "variant_idx": 14,
+      "part": "Bolts_M10_1",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.3602
+    },
+    {
+      "variant_idx": 15,
+      "part": "Bolts_M10_5",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.12
+    },
+    {
+      "variant_idx": 16,
+      "part": "Bolts_M10_5",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.1277
+    },
+    {
+      "variant_idx": 18,
+      "part": "Bolts_M10_5",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.1996
+    },
+    {
+      "variant_idx": 19,
+      "part": "Bolts_M10_5",
+      "gt": "ABSENT",
+      "pred": "UNCERTAIN",
+      "score": 0.3117
+    },
+    {
+      "variant_idx": 20,
+      "part": "Bolts_M8_1",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.1291
+    },
+    {
+      "variant_idx": 21,
+      "part": "Bolts_M8_1",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.1282
+    },
+    {
+      "variant_idx": 22,
+      "part": "Bolts_M8_1",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.1388
+    },
+    {
+      "variant_idx": 23,
+      "part": "Bolts_M8_1",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.185
+    },
+    {
+      "variant_idx": 24,
+      "part": "Bolts_M8_1",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.1153
+    },
+    {
+      "variant_idx": 25,
+      "part": "Bolts_M8_2",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.1892
+    },
+    {
+      "variant_idx": 26,
+      "part": "Bolts_M8_2",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.1828
+    },
+    {
+      "variant_idx": 27,
+      "part": "Bolts_M8_2",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.1127
+    },
+    {
+      "variant_idx": 28,
+      "part": "Bolts_M8_2",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.2411
+    },
+    {
+      "variant_idx": 29,
+      "part": "Bolts_M8_2",
+      "gt": "PRESENT",
+      "pred": "ABSENT",
+      "score": 0.1533
+    }
+  ]
+}
